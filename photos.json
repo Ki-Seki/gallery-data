@@ -1,5 +1,32 @@
 [
  {
+  "id": "MVIMG_20261101_163306_1795834485100edit",
+  "src": "photos/MVIMG_20261101_163306_1795834485100edit.jpg",
+  "thumb": "thumbs/MVIMG_20261101_163306_1795834485100edit.webp",
+  "w": 1552,
+  "h": 2069,
+  "tw": 720,
+  "th": 960,
+  "bytes": 710745,
+  "color": "#857b6c",
+  "taken": "2026-11-01T16:33:06",
+  "exif": {
+   "camera": "Xiaomi 17 Ultra by Leica",
+   "focal": 26.5,
+   "focal35": 200,
+   "fnumber": 2.96,
+   "exposure": 0.0014,
+   "iso": 200,
+   "gps": [
+    39.923669,
+    116.390486
+   ]
+  },
+  "dhash": "00248024b42d2184bad55035525337460ae40ccf90c0526aa8d8e15abcc1e4a8",
+  "v": "aaa933ba9e",
+  "schema": 2
+ },
+ {
   "id": "IMG_20260813_191846",
   "src": "photos/IMG_20260813_191846.jpg",
   "thumb": "thumbs/IMG_20260813_191846.webp",
