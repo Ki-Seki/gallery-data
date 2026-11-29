@@ -2,66 +2,16 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>The Kiseki Gallery</title>
-    <meta name="description" content="A pile of photographs by Shichao Song." />
-    <meta property="og:title" content="The Kiseki Gallery" />
-    <meta property="og:type" content="website" />
-    <meta property="og:description" content="A pile of photographs by Shichao Song." />
-    <meta name="theme-color" content="#f1f0ec" media="(prefers-color-scheme: light)" />
-    <meta name="theme-color" content="#151514" media="(prefers-color-scheme: dark)" />
-    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500&display=swap" />
-    <link rel="stylesheet" href="assets/style.css" />
-    <script src="assets/app.js" defer></script>
+    <link rel="canonical" href="https://ki-seki.github.io/gallery/" />
+    <!-- This site only holds the gallery's photos; the page is part of the blog.
+         The script keeps a photo's id (the #fragment); the refresh is for no script. -->
+    <script>
+      location.replace('https://ki-seki.github.io/gallery/' + location.hash)
+    </script>
+    <meta http-equiv="refresh" content="0; url=https://ki-seki.github.io/gallery/" />
   </head>
   <body>
-    <header class="intro">
-      <p>
-        Photographs by Shichao Song.<br />
-        Writing at
-        <a href="https://ki-seki.github.io/" target="_blank" rel="noopener noreferrer"
-          >The Kiseki Log <span aria-hidden="true">↗</span></a
-        >
-      </p>
-    </header>
-
-    <main class="table" id="table">
-      <div class="pile" id="pile" aria-hidden="true"></div>
-      <p class="empty" hidden>The table is empty. Drop some photos into <code>photos/</code>.</p>
-    </main>
-
-    <nav class="bar" aria-label="Gallery">
-      <a class="title" href="./">The Kiseki Gallery</a>
-      <span><button type="button" data-act="prev">prev</button> &middot; <button type="button" data-act="next">next</button></span>
-      <span><button type="button" data-act="shuffle">shuffle</button></span>
-      <span class="index"><span data-cur>0000</span> / <span data-total>0000</span></span>
-    </nav>
-
-    <div class="viewer" id="viewer" role="dialog" aria-modal="true" aria-label="Photo" hidden>
-      <figure class="stage">
-        <div class="frame">
-          <img class="lo" alt="" draggable="false" />
-          <img class="hi" alt="" draggable="false" />
-        </div>
-      </figure>
-      <aside class="info" aria-label="Photo details" hidden><dl></dl></aside>
-      <nav class="bar" aria-label="Photo">
-        <span
-          ><button type="button" data-act="close">close</button> &middot;
-          <button type="button" data-act="info" aria-pressed="false">info</button></span
-        >
-        <span><button type="button" data-act="vprev">prev</button> &middot; <button type="button" data-act="vnext">next</button></span>
-        <span class="zoom"
-          >zoom <button type="button" data-act="zoomout" aria-label="Zoom out">&#xFF0D;</button>
-          <span data-zoom>100%</span>
-          <button type="button" data-act="zoomin" aria-label="Zoom in">&#xFF0B;</button></span
-        >
-        <span class="index"><span data-cur>0000</span> / <span data-total>0000</span></span>
-      </nav>
-      <div class="cursor" aria-hidden="true"></div>
-    </div>
+    <p><a href="https://ki-seki.github.io/gallery/">The Kiseki Gallery</a> is at ki-seki.github.io/gallery.</p>
   </body>
 </html>

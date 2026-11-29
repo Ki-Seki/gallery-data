@@ -47,7 +47,7 @@ jobs:
       - name: Assemble site
         run: |
           mkdir _site
-          cp -r index.html assets photos thumbs photos.json _site/
+          cp -r index.html photos thumbs photos.json _site/
 
       - uses: actions/configure-pages@v6
 

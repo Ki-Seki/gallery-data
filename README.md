@@ -1,8 +1,8 @@
-# The Kiseki Gallery
+# The Kiseki Gallery: photos
 
-A shuffled pile of photo prints. Drag the top one away to see the next, click it to look closer.
+The photos of [The Kiseki Gallery](https://ki-seki.github.io/gallery/), a shuffled pile of photo prints: drag the top one away to see the next, click it to look closer.
 
-https://ki-seki.github.io/gallery/
+The page itself is part of the blog ([Ki-Seki/ki-seki.github.io](https://github.com/Ki-Seki/ki-seki.github.io): `content/gallery`, `layouts/gallery`, `assets/js/gallery.js`). This repo holds the photos, optimizes them and publishes them with their manifest at https://ki-seki.github.io/gallery-data/, where the page reads them.
 
 ## Adding photos
 
@@ -22,26 +22,26 @@ JPEG, PNG, HEIC, WebP, TIFF and AVIF all work. Photos uploaded to the repo root 
 ## In the viewer
 
 - `prev` / `next`, arrow keys, swipe, or click the left / right half of the photo
+- `close`, `Esc`, the Back button, or pull the photo down to put it back on the pile
 - zoom with the scroll wheel, a trackpad or touch pinch, a double click / double tap, `+` / `-` / `0`, or the `－ ＋` buttons; drag to pan
 - `info` (or `i`) shows the EXIF details and a map link when the photo has a location
 
-## Local preview
+## Running the script locally
 
 ```bash
 pip install -r scripts/requirements.txt
 python scripts/process.py
-python -m http.server 4173
 ```
 
-Then open http://localhost:4173.
+The page shows new photos once the workflow has deployed them.
 
 ## Layout
 
 ```
-index.html, assets/   the page (static, no build step)
 photos/               photos (upload here; optimized in place)
 thumbs/               generated thumbnails
-photos.json           generated manifest
+photos.json           generated manifest, read by the page
+index.html            sends a visitor of this site on to the gallery
 scripts/process.py    optimize, dedupe, thumbnail, manifest
 .github/workflows/    run the script, commit, deploy
 ```
@@ -50,4 +50,4 @@ Tunables (`MAX_EDGE`, `QUALITY`, `THUMB_EDGE`, `DUP_BITS`, …) sit at the top o
 
 ## Acknowledgements
 
-The look and feel (the Geist type, the four-column bar along the bottom, the `0001 / 0045` counter, the `－ ＋` controls, the prev / next cursor label) is borrowed from [Bridget](https://github.com/Sped0n/bridget) by [Sped0n](https://github.com/Sped0n), a minimal Hugo theme for photographers and the theme of this gallery's previous version. Thank you!
+The look and feel of the page (the four-column bar along the bottom, the `0001 / 0045` counter, the `－ ＋` controls, the prev / next cursor label) is borrowed from [Bridget](https://github.com/Sped0n/bridget) by [Sped0n](https://github.com/Sped0n), a minimal Hugo theme for photographers and the theme of this gallery's previous version. Thank you!
