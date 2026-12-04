@@ -1286,5 +1286,21 @@
   "dhash": "fe20c7c83bd0edf0f7c0f6e5f6e5f085f4a7f6e5e6e1fcf49fd4afe92668a78c",
   "v": "98ab3b49a5",
   "schema": 2
+ },
+ {
+  "id": "photo",
+  "src": "photos/photo.jpg",
+  "thumb": "thumbs/photo.webp",
+  "w": 1536,
+  "h": 1024,
+  "tw": 960,
+  "th": 640,
+  "bytes": 452758,
+  "color": "#b05a31",
+  "taken": null,
+  "exif": {},
+  "dhash": "9e8cb4d53413760acf134a52739463436b1529984d94c9a4cda1d9c19ae23152",
+  "v": "5dee12d95a",
+  "schema": 2
  }
 ]
