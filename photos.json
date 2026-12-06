@@ -1,8 +1,8 @@
 [
  {
-  "id": "IMG_20261205_120328",
-  "src": "photos/IMG_20261205_120328.jpg",
-  "thumb": "thumbs/IMG_20261205_120328.webp",
+  "id": "IMG_20261205_120328_1796452175664edit",
+  "src": "photos/IMG_20261205_120328_1796452175664edit.jpg",
+  "thumb": "thumbs/IMG_20261205_120328_1796452175664edit.webp",
   "w": 1801,
   "h": 2400,
   "tw": 720,
@@ -54,9 +54,9 @@
   "schema": 3
  },
  {
-  "id": "photo",
-  "src": "photos/photo.jpg",
-  "thumb": "thumbs/photo.webp",
+  "id": "file_00000000052881f5b8c8b1f0969a9bfa",
+  "src": "photos/file_00000000052881f5b8c8b1f0969a9bfa.jpg",
+  "thumb": "thumbs/file_00000000052881f5b8c8b1f0969a9bfa.webp",
   "w": 1536,
   "h": 1024,
   "tw": 960,
