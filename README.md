@@ -16,6 +16,8 @@ The page itself is part of the blog ([Ki-Seki/ki-seki.github.io](https://github.
 
 JPEG, PNG, HEIC, WebP, TIFF and AVIF all work. Photos uploaded to the repo root by mistake get moved into `photos/`.
 
+A photo keeps its file's name, which is also its link (`/gallery/#name`). Only what cannot stand in a link as it is becomes a `-`: spaces, the characters a URL treats specially, and everything outside plain ASCII (Chinese, say).
+
 **Removing a photo**: delete it from `photos/`; its thumbnail, its video and its manifest entry go with it.
 
 > The web uploader takes files up to 25 MB. For bigger ones (a 40 MB edit export, say), use `git push` (100 MB limit), or run the script locally first so the full-size original never enters git history.
