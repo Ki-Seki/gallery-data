@@ -48,6 +48,7 @@ jobs:
         run: |
           mkdir _site
           cp -r index.html photos thumbs photos.json _site/
+          if [ -d live ]; then cp -r live _site/; fi
 
       - uses: actions/configure-pages@v6
 
