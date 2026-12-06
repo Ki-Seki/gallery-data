@@ -356,57 +356,6 @@
   "schema": 3
  },
  {
-  "id": "IMG_20260419_123806",
-  "src": "photos/IMG_20260419_123806.jpg",
-  "thumb": "thumbs/IMG_20260419_123806.webp",
-  "w": 2400,
-  "h": 1807,
-  "tw": 960,
-  "th": 723,
-  "bytes": 668849,
-  "color": "#8b877b",
-  "taken": "2026-04-19T12:38:06",
-  "exif": {
-   "camera": "Xiaomi 17 Ultra by Leica",
-   "focal": 19.9,
-   "focal35": 75,
-   "fnumber": 2.39,
-   "exposure": 0.006381,
-   "iso": 50,
-   "gps": [
-    39.996413,
-    116.26815
-   ],
-   "program": "program",
-   "metering": "center",
-   "flash": false,
-   "wb": "auto",
-   "zoom": 3.2,
-   "style": "Standard",
-   "hdr": true
-  },
-  "tz": "+08:00",
-  "profile": "Display P3",
-  "orig": {
-   "w": 4080,
-   "h": 3072,
-   "bytes": 8391611,
-   "format": "JPEG"
-  },
-  "made": {
-   "author": "Shichao Song",
-   "copyright": "ki-seki.github.io",
-   "signer": "Xiaomi Communications Co., Ltd",
-   "tools": [
-    "Xiaomi Camera"
-   ]
-  },
-  "hdr": true,
-  "dhash": "a800b2009c00aa00a300c580c180cd98c598e998f9887588e8b4d4b583b91588",
-  "v": "52d4f6f150",
-  "schema": 3
- },
- {
   "id": "IMG_20260419_122001_1776599326060edit",
   "src": "photos/IMG_20260419_122001_1776599326060edit.jpg",
   "thumb": "thumbs/IMG_20260419_122001_1776599326060edit.webp",
@@ -886,60 +835,6 @@
   "schema": 3
  },
  {
-  "id": "IMG_20260404_130241_1775297058129edit",
-  "src": "photos/IMG_20260404_130241_1775297058129edit.jpg",
-  "thumb": "thumbs/IMG_20260404_130241_1775297058129edit.webp",
-  "w": 1807,
-  "h": 2400,
-  "tw": 723,
-  "th": 960,
-  "bytes": 699053,
-  "color": "#1c1a1b",
-  "taken": "2026-04-04T13:02:41",
-  "exif": {
-   "camera": "Xiaomi 17 Ultra by Leica",
-   "focal": 26.5,
-   "focal35": 115,
-   "fnumber": 2.96,
-   "exposure": 0.000625,
-   "iso": 400,
-   "gps": [
-    39.869229,
-    116.371307
-   ],
-   "program": "manual",
-   "metering": "center",
-   "flash": false,
-   "wb": "auto",
-   "style": "Standard",
-   "hdr": true
-  },
-  "tz": "+08:00",
-  "profile": "Display P3",
-  "orig": {
-   "w": 3072,
-   "h": 4080,
-   "bytes": 12401160,
-   "format": "JPEG"
-  },
-  "made": {
-   "author": "Shichao Song",
-   "copyright": "ki-seki.github.io",
-   "signer": "Xiaomi Communications Co., Ltd",
-   "tools": [
-    "Xiaomi Camera",
-    "Xiaomi MediaEditor"
-   ],
-   "edits": [
-    "adjustedColor"
-   ]
-  },
-  "hdr": true,
-  "dhash": "47256fa4e7a44f84678267894f80bf807e889e808f01bcc501cc2fccbfc19ac5",
-  "v": "43251fb207",
-  "schema": 3
- },
- {
   "id": "IMG_20260404_134549_1775400287228edit",
   "src": "photos/IMG_20260404_134549_1775400287228edit.jpg",
   "thumb": "thumbs/IMG_20260404_134549_1775400287228edit.webp",
@@ -1075,64 +970,6 @@
   },
   "dhash": "49fc53f6d3a45b425be65cf43870088609d6a672b6c222e3cd83fe03fe40fc02",
   "v": "1006055aa7",
-  "schema": 3
- },
- {
-  "id": "MVIMG_20260325_131349_1774416419015edit",
-  "src": "photos/MVIMG_20260325_131349_1774416419015edit.jpg",
-  "thumb": "thumbs/MVIMG_20260325_131349_1774416419015edit.webp",
-  "w": 1799,
-  "h": 2400,
-  "tw": 720,
-  "th": 960,
-  "bytes": 572455,
-  "color": "#b8492c",
-  "taken": "2026-03-25T13:13:50",
-  "exif": {
-   "camera": "Xiaomi 17 Ultra by Leica",
-   "focal": 8.7,
-   "focal35": 35,
-   "fnumber": 1.67,
-   "exposure": 0.004173,
-   "iso": 50,
-   "gps": [
-    39.952862,
-    116.311328
-   ],
-   "program": "program",
-   "metering": "center",
-   "flash": false,
-   "wb": "auto",
-   "live": true,
-   "style": "Standard",
-   "hdr": true
-  },
-  "tz": "+08:00",
-  "profile": "Display P3",
-  "orig": {
-   "w": 3072,
-   "h": 4096
-  },
-  "made": {
-   "author": "Shichao Song",
-   "copyright": "ki-seki.github.io",
-   "signer": "Xiaomi Communications Co., Ltd",
-   "tools": [
-    "Xiaomi Camera",
-    "Xiaomi MediaEditor"
-   ],
-   "edits": [
-    "cropped"
-   ]
-  },
-  "hdr": true,
-  "live": {
-   "src": "live/MVIMG_20260325_131349_1774416419015edit.mp4",
-   "bytes": 2286844,
-   "secs": 2.8
-  },
-  "dhash": "68620fe440f449883526249c249264b424cbee677a27c318899839586138c07e",
-  "v": "106c83b5ec",
   "schema": 3
  },
  {
