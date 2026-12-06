@@ -142,7 +142,8 @@ def is_done(p: Path) -> bool:
 
 
 def slug(stem: str) -> str:
-    return re.sub(r"[\s#?%&+/\\]+", "-", stem).strip("-.") or "photo"
+    """A file name that can stand in a link as it is: all that is not plain ASCII, and what a URL treats specially, becomes a hyphen."""
+    return re.sub(r"(?:[^!-~]|[#?%&+/\\])+", "-", stem).strip("-.") or "photo"
 
 
 # --- EXIF -------------------------------------------------------------------
