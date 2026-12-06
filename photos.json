@@ -2184,28 +2184,5 @@
   "dhash": "fe20c7c83bd0edf0f7c0f6e5f6e5f085f4a7f6e5e6e1fcf49fd4afe92668a78c",
   "v": "22f1c332e1",
   "schema": 3
- },
- {
-  "id": "photo",
-  "src": "photos/photo.jpg",
-  "thumb": "thumbs/photo.webp",
-  "w": 2400,
-  "h": 2400,
-  "tw": 960,
-  "th": 960,
-  "bytes": 731622,
-  "color": "#3e3d37",
-  "taken": null,
-  "exif": {},
-  "profile": "sRGB",
-  "orig": {
-   "w": 2736,
-   "h": 2736,
-   "bytes": 9452855,
-   "format": "PNG"
-  },
-  "dhash": "ac9da88e3b581c794d535d1b6f3b1d2f051f078d059f07bc273d843e0c3ed13f",
-  "v": "fb3c6f58ca",
-  "schema": 3
  }
 ]
