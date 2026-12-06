@@ -3,11 +3,11 @@
   "id": "IMG_20261205_120328",
   "src": "photos/IMG_20261205_120328.jpg",
   "thumb": "thumbs/IMG_20261205_120328.webp",
-  "w": 1800,
+  "w": 1801,
   "h": 2400,
   "tw": 720,
   "th": 960,
-  "bytes": 460014,
+  "bytes": 632884,
   "color": "#737373",
   "taken": "2026-12-05T12:03:28",
   "exif": {
@@ -20,11 +20,67 @@
    "gps": [
     34.761412,
     113.770678
+   ],
+   "program": "program",
+   "metering": "center",
+   "flash": false,
+   "wb": "auto",
+   "style": "Standard",
+   "hdr": true
+  },
+  "tz": "+08:00",
+  "profile": "Display P3",
+  "orig": {
+   "w": 3072,
+   "h": 4080
+  },
+  "made": {
+   "author": "Shichao Song",
+   "copyright": "ki-seki.github.io",
+   "signer": "Xiaomi Communications Co., Ltd",
+   "tools": [
+    "Xiaomi Camera",
+    "Xiaomi MediaEditor"
+   ],
+   "edits": [
+    "cropped",
+    "edited",
+    "adjustedColor"
    ]
   },
-  "dhash": "00808000428092c0c060e800fdd3f947b0cf30c73c476aa70ea338a739673047",
-  "v": "599e02a469",
-  "schema": 2
+  "hdr": true,
+  "dhash": "00800000428092c0c060ec00fdd3f947b0cf30c73c476aa70ea338a739673047",
+  "v": "786e2400a6",
+  "schema": 3
+ },
+ {
+  "id": "photo",
+  "src": "photos/photo.jpg",
+  "thumb": "thumbs/photo.webp",
+  "w": 1536,
+  "h": 1024,
+  "tw": 960,
+  "th": 640,
+  "bytes": 453675,
+  "color": "#b05a31",
+  "taken": "2026-12-04T15:41:03",
+  "exif": {},
+  "tz": "+00:00",
+  "orig": {
+   "bytes": 3531634,
+   "format": "PNG"
+  },
+  "made": {
+   "when": "2026-12-04T15:41:03Z",
+   "ai": true,
+   "signer": "OpenAI OpCo, LLC",
+   "tools": [
+    "ChatGPT gpt-image"
+   ]
+  },
+  "dhash": "9e8cb4d53413760acf134a52739463436b1529984d94c9a4cda1d9c19ae23152",
+  "v": "c1734d560a",
+  "schema": 3
  },
  {
   "id": "MVIMG_20261101_163306_1795834485100edit",
@@ -34,7 +90,7 @@
   "h": 2069,
   "tw": 720,
   "th": 960,
-  "bytes": 710745,
+  "bytes": 1125439,
   "color": "#857b6c",
   "taken": "2026-11-01T16:33:06",
   "exif": {
@@ -47,11 +103,43 @@
    "gps": [
     39.923669,
     116.390486
+   ],
+   "program": "program",
+   "metering": "center",
+   "flash": false,
+   "wb": "auto",
+   "live": true,
+   "style": "Standard",
+   "hdr": true
+  },
+  "tz": "+08:00",
+  "profile": "Display P3",
+  "orig": {
+   "w": 3072,
+   "h": 4080
+  },
+  "made": {
+   "author": "Shichao Song",
+   "copyright": "ki-seki.github.io",
+   "signer": "Xiaomi Communications Co., Ltd",
+   "tools": [
+    "Xiaomi Camera",
+    "Xiaomi MediaEditor"
+   ],
+   "edits": [
+    "cropped",
+    "edited"
    ]
   },
+  "hdr": true,
+  "live": {
+   "src": "live/MVIMG_20261101_163306_1795834485100edit.mp4",
+   "bytes": 1016231,
+   "secs": 3.1
+  },
   "dhash": "00248024b42d2184bad55035525337460ae40ccf90c0526aa8d8e15abcc1e4a8",
-  "v": "aaa933ba9e",
-  "schema": 2
+  "v": "afb2885f88",
+  "schema": 3
  },
  {
   "id": "IMG_20260813_191846",
@@ -61,7 +149,7 @@
   "h": 2400,
   "tw": 720,
   "th": 960,
-  "bytes": 812450,
+  "bytes": 1054306,
   "color": "#365a7d",
   "taken": "2026-08-13T18:51:52",
   "exif": {
@@ -74,11 +162,39 @@
    "gps": [
     39.967832,
     116.303828
+   ],
+   "alt": 44,
+   "program": "program",
+   "metering": "center",
+   "flash": false,
+   "wb": "auto",
+   "style": "Standard",
+   "hdr": true
+  },
+  "tz": "+08:00",
+  "profile": "Display P3",
+  "orig": {
+   "w": 3072,
+   "h": 4096,
+   "bytes": 10013544,
+   "format": "JPEG"
+  },
+  "made": {
+   "author": "Shichao Song",
+   "copyright": "ki-seki.github.io",
+   "signer": "Xiaomi Communications Co., Ltd",
+   "tools": [
+    "Xiaomi Camera",
+    "Xiaomi MediaEditor"
+   ],
+   "edits": [
+    "cropped"
    ]
   },
+  "hdr": true,
   "dhash": "0050acc03504319170c1557555d830526d609c1aa08af2407fe38dc4679890d8",
-  "v": "b33a31e788",
-  "schema": 2
+  "v": "7d5d169926",
+  "schema": 3
  },
  {
   "id": "MVIMG_20260505_051159",
@@ -88,7 +204,7 @@
   "h": 2400,
   "tw": 723,
   "th": 960,
-  "bytes": 146453,
+  "bytes": 193802,
   "color": "#895f42",
   "taken": "2026-05-05T05:11:59",
   "exif": {
@@ -101,11 +217,41 @@
    "gps": [
     39.893421,
     116.315089
+   ],
+   "program": "program",
+   "metering": "center",
+   "flash": false,
+   "wb": "auto",
+   "zoom": 17.2,
+   "live": true,
+   "style": "Standard",
+   "hdr": true
+  },
+  "tz": "+08:00",
+  "profile": "Display P3",
+  "orig": {
+   "w": 3072,
+   "h": 4080,
+   "bytes": 8179122,
+   "format": "JPEG"
+  },
+  "made": {
+   "author": "Shichao Song",
+   "copyright": "ki-seki.github.io",
+   "signer": "Xiaomi Communications Co., Ltd",
+   "tools": [
+    "Xiaomi Camera"
    ]
   },
+  "hdr": true,
+  "live": {
+   "src": "live/MVIMG_20260505_051159.mp4",
+   "bytes": 1979684,
+   "secs": 3.1
+  },
   "dhash": "fc40f940eb80e900e900ebc0cf40cfc0cd80cc808f001f402f00558061603470",
-  "v": "9ec806c4d7",
-  "schema": 2
+  "v": "855e818cf6",
+  "schema": 3
  },
  {
   "id": "IMG_20260419_133218",
@@ -115,7 +261,7 @@
   "h": 1807,
   "tw": 960,
   "th": 723,
-  "bytes": 1073907,
+  "bytes": 1384125,
   "color": "#394634",
   "taken": "2026-04-19T13:32:18",
   "exif": {
@@ -128,11 +274,35 @@
    "gps": [
     39.99916,
     116.263292
+   ],
+   "program": "program",
+   "metering": "center",
+   "flash": false,
+   "wb": "auto",
+   "zoom": 3.8,
+   "style": "Standard",
+   "hdr": true
+  },
+  "tz": "+08:00",
+  "profile": "Display P3",
+  "orig": {
+   "w": 4080,
+   "h": 3072,
+   "bytes": 29435235,
+   "format": "JPEG"
+  },
+  "made": {
+   "author": "Shichao Song",
+   "copyright": "ki-seki.github.io",
+   "signer": "Xiaomi Communications Co., Ltd",
+   "tools": [
+    "Xiaomi Camera"
    ]
   },
+  "hdr": true,
   "dhash": "d288eb807148ae205220f604c701d581ed015801f800f800fa20fa10f802f800",
-  "v": "7d561914e2",
-  "schema": 2
+  "v": "311f5f7f19",
+  "schema": 3
  },
  {
   "id": "IMG_20260419_124717",
@@ -142,7 +312,7 @@
   "h": 1807,
   "tw": 960,
   "th": 723,
-  "bytes": 427054,
+  "bytes": 527768,
   "color": "#9a9480",
   "taken": "2026-04-19T12:47:17",
   "exif": {
@@ -155,38 +325,35 @@
    "gps": [
     39.991841,
     116.275108
+   ],
+   "program": "program",
+   "metering": "center",
+   "flash": false,
+   "wb": "auto",
+   "zoom": 8.6,
+   "style": "Standard",
+   "hdr": true
+  },
+  "tz": "+08:00",
+  "profile": "Display P3",
+  "orig": {
+   "w": 4080,
+   "h": 3072,
+   "bytes": 8336248,
+   "format": "JPEG"
+  },
+  "made": {
+   "author": "Shichao Song",
+   "copyright": "ki-seki.github.io",
+   "signer": "Xiaomi Communications Co., Ltd",
+   "tools": [
+    "Xiaomi Camera"
    ]
   },
+  "hdr": true,
   "dhash": "288094449a025a04ac9a1ca55ce36b197d7122137e001685d49323011073760f",
-  "v": "1f6458ab86",
-  "schema": 2
- },
- {
-  "id": "IMG_20260419_123806",
-  "src": "photos/IMG_20260419_123806.jpg",
-  "thumb": "thumbs/IMG_20260419_123806.webp",
-  "w": 2400,
-  "h": 1807,
-  "tw": 960,
-  "th": 723,
-  "bytes": 540297,
-  "color": "#8b877b",
-  "taken": "2026-04-19T12:38:06",
-  "exif": {
-   "camera": "Xiaomi 17 Ultra by Leica",
-   "focal": 19.9,
-   "focal35": 75,
-   "fnumber": 2.39,
-   "exposure": 0.006381,
-   "iso": 50,
-   "gps": [
-    39.996413,
-    116.26815
-   ]
-  },
-  "dhash": "a800b2009c00aa00a300c580c180cd98c598e998f9887588e8b4d4b583b91588",
-  "v": "f862d34958",
-  "schema": 2
+  "v": "d4b8236f81",
+  "schema": 3
  },
  {
   "id": "IMG_20260419_122001_1776599326060edit",
@@ -196,7 +363,7 @@
   "h": 2400,
   "tw": 720,
   "th": 960,
-  "bytes": 700489,
+  "bytes": 964629,
   "color": "#babdaf",
   "taken": "2026-04-19T12:20:01",
   "exif": {
@@ -210,11 +377,38 @@
    "gps": [
     39.996574,
     116.269311
+   ],
+   "program": "program",
+   "metering": "center",
+   "flash": false,
+   "wb": "auto",
+   "hdr": true,
+   "style": "Standard"
+  },
+  "tz": "+08:00",
+  "profile": "Display P3",
+  "orig": {
+   "w": 3072,
+   "h": 4096
+  },
+  "made": {
+   "author": "Shichao Song",
+   "copyright": "ki-seki.github.io",
+   "signer": "Xiaomi Communications Co., Ltd",
+   "tools": [
+    "Xiaomi Camera",
+    "Xiaomi MediaEditor"
+   ],
+   "edits": [
+    "edited",
+    "cropped",
+    "adjustedColor"
    ]
   },
+  "hdr": true,
   "dhash": "cc516cd54db456a69734462c4b3a4a7de937c11ed86be2490cc95a654a72166c",
-  "v": "de77c9ba1d",
-  "schema": 2
+  "v": "81fd3a6562",
+  "schema": 3
  },
  {
   "id": "MVIMG_20260419_120741",
@@ -224,7 +418,7 @@
   "h": 1807,
   "tw": 960,
   "th": 723,
-  "bytes": 192746,
+  "bytes": 273674,
   "color": "#c9c6c2",
   "taken": "2026-04-19T12:07:41",
   "exif": {
@@ -238,11 +432,41 @@
    "gps": [
     39.994707,
     116.274256
+   ],
+   "program": "program",
+   "metering": "center",
+   "flash": false,
+   "wb": "auto",
+   "zoom": 6.9,
+   "live": true,
+   "style": "Standard",
+   "hdr": true
+  },
+  "tz": "+08:00",
+  "profile": "Display P3",
+  "orig": {
+   "w": 4080,
+   "h": 3072,
+   "bytes": 8288719,
+   "format": "JPEG"
+  },
+  "made": {
+   "author": "Shichao Song",
+   "copyright": "ki-seki.github.io",
+   "signer": "Xiaomi Communications Co., Ltd",
+   "tools": [
+    "Xiaomi Camera"
    ]
   },
+  "hdr": true,
+  "live": {
+   "src": "live/MVIMG_20260419_120741.mp4",
+   "bytes": 1838312,
+   "secs": 3.1
+  },
   "dhash": "60006000600028002000200020002000000000000000000002743205e9082000",
-  "v": "6bce8c5b22",
-  "schema": 2
+  "v": "61d7198b89",
+  "schema": 3
  },
  {
   "id": "MVIMG_20260419_113932",
@@ -252,7 +476,7 @@
   "h": 2400,
   "tw": 720,
   "th": 960,
-  "bytes": 670936,
+  "bytes": 854620,
   "color": "#7e7d64",
   "taken": "2026-04-19T11:39:32",
   "exif": {
@@ -265,11 +489,41 @@
    "gps": [
     39.99864,
     116.275258
+   ],
+   "program": "program",
+   "metering": "center",
+   "flash": false,
+   "wb": "auto",
+   "zoom": 2.1,
+   "hdr": true,
+   "live": true,
+   "style": "Standard"
+  },
+  "tz": "+08:00",
+  "profile": "Display P3",
+  "orig": {
+   "w": 3072,
+   "h": 4096,
+   "bytes": 9107328,
+   "format": "JPEG"
+  },
+  "made": {
+   "author": "Shichao Song",
+   "copyright": "ki-seki.github.io",
+   "signer": "Xiaomi Communications Co., Ltd",
+   "tools": [
+    "Xiaomi Camera"
    ]
   },
+  "hdr": true,
+  "live": {
+   "src": "live/MVIMG_20260419_113932.mp4",
+   "bytes": 1856309,
+   "secs": 1.8
+  },
   "dhash": "44730072086920d908f308f18ce21dc215a535fd34faa07520643070a06690e1",
-  "v": "db76df2316",
-  "schema": 2
+  "v": "daef79ef7c",
+  "schema": 3
  },
  {
   "id": "IMG_20260419_111210_1776597368452edit",
@@ -279,7 +533,7 @@
   "h": 2400,
   "tw": 720,
   "th": 960,
-  "bytes": 479928,
+  "bytes": 615377,
   "color": "#222a0f",
   "taken": "2026-04-19T11:11:13",
   "exif": {
@@ -293,11 +547,26 @@
    "gps": [
     40.001416,
     116.270213
-   ]
+   ],
+   "program": "program",
+   "metering": "center",
+   "flash": false,
+   "wb": "auto",
+   "style": "Standard",
+   "hdr": true
   },
+  "tz": "+08:00",
+  "profile": "Display P3",
+  "orig": {
+   "w": 4875,
+   "h": 6500,
+   "bytes": 35386097,
+   "format": "JPEG"
+  },
+  "hdr": true,
   "dhash": "af846e72b9717b11f689d18c671c2c4e9dcd1d861d85a8c229c599c1183adb53",
-  "v": "aa16d86826",
-  "schema": 2
+  "v": "cf25b453ca",
+  "schema": 3
  },
  {
   "id": "IMG_20260418_230316",
@@ -307,7 +576,7 @@
   "h": 2400,
   "tw": 720,
   "th": 960,
-  "bytes": 261347,
+  "bytes": 323922,
   "color": "#39382a",
   "taken": "2026-04-18T23:02:45",
   "exif": {
@@ -321,11 +590,27 @@
    "gps": [
     39.968066,
     116.303213
-   ]
+   ],
+   "program": "program",
+   "metering": "center",
+   "flash": false,
+   "wb": "auto",
+   "zoom": 2.0,
+   "style": "Standard",
+   "hdr": true
   },
+  "tz": "+08:00",
+  "profile": "Display P3",
+  "orig": {
+   "w": 6144,
+   "h": 8192,
+   "bytes": 21559593,
+   "format": "JPEG"
+  },
+  "hdr": true,
   "dhash": "c1c800d805640fec1fc83f4ebf87be83fd81fb03fc47f8c67aefadef8fffff9f",
-  "v": "8554741108",
-  "schema": 2
+  "v": "bc1efb5555",
+  "schema": 3
  },
  {
   "id": "MVIMG_20260407_144552",
@@ -335,7 +620,7 @@
   "h": 2400,
   "tw": 720,
   "th": 960,
-  "bytes": 650292,
+  "bytes": 886265,
   "color": "#5e6e81",
   "taken": "2026-04-07T14:45:52",
   "exif": {
@@ -348,11 +633,41 @@
    "gps": [
     39.983764,
     116.475886
+   ],
+   "program": "program",
+   "metering": "center",
+   "flash": false,
+   "wb": "auto",
+   "zoom": 2.0,
+   "live": true,
+   "style": "Standard",
+   "hdr": true
+  },
+  "tz": "+08:00",
+  "profile": "Display P3",
+  "orig": {
+   "w": 3072,
+   "h": 4096,
+   "bytes": 12641114,
+   "format": "JPEG"
+  },
+  "made": {
+   "author": "Shichao Song",
+   "copyright": "ki-seki.github.io",
+   "signer": "Xiaomi Communications Co., Ltd",
+   "tools": [
+    "Xiaomi Camera"
    ]
   },
+  "hdr": true,
+  "live": {
+   "src": "live/MVIMG_20260407_144552.mp4",
+   "bytes": 4241768,
+   "secs": 3.1
+  },
   "dhash": "ff00ff00ff00ff007f007e005fc0de87fb91f1a23d88b3966388cf0d9f0d1e07",
-  "v": "10dcafb1af",
-  "schema": 2
+  "v": "fcef176ffb",
+  "schema": 3
  },
  {
   "id": "IMG_20260405_085157",
@@ -362,7 +677,7 @@
   "h": 2400,
   "tw": 723,
   "th": 960,
-  "bytes": 685963,
+  "bytes": 955567,
   "color": "#66686f",
   "taken": "2026-04-04T15:53:39",
   "exif": {
@@ -372,11 +687,27 @@
    "fnumber": 2.96,
    "exposure": 0.01,
    "iso": 50,
-   "bias": 0.17
+   "bias": 0.17,
+   "program": "program",
+   "metering": "center",
+   "flash": false,
+   "wb": "auto",
+   "zoom": 8.6,
+   "style": "Standard",
+   "hdr": true
   },
+  "tz": "+08:00",
+  "profile": "Display P3",
+  "orig": {
+   "w": 6144,
+   "h": 8160,
+   "bytes": 25337386,
+   "format": "JPEG"
+  },
+  "hdr": true,
   "dhash": "a347b305d28cb50d573c669c73380e6dca454865322d22bfec9efdcdfddfb9fe",
-  "v": "4d87c5aeed",
-  "schema": 2
+  "v": "3a9b6a0571",
+  "schema": 3
  },
  {
   "id": "MVIMG_20260404_155041_1775399712576edit",
@@ -386,7 +717,7 @@
   "h": 2400,
   "tw": 723,
   "th": 960,
-  "bytes": 1057049,
+  "bytes": 1328432,
   "color": "#999794",
   "taken": "2026-04-04T15:50:41",
   "exif": {
@@ -395,11 +726,42 @@
    "focal35": 200,
    "fnumber": 2.96,
    "exposure": 0.005868,
-   "iso": 50
+   "iso": 50,
+   "program": "program",
+   "metering": "center",
+   "flash": false,
+   "wb": "auto",
+   "live": true,
+   "style": "Standard",
+   "hdr": true
+  },
+  "tz": "+08:00",
+  "profile": "Display P3",
+  "orig": {
+   "w": 3072,
+   "h": 4080
+  },
+  "made": {
+   "author": "Shichao Song",
+   "copyright": "ki-seki.github.io",
+   "signer": "Xiaomi Communications Co., Ltd",
+   "tools": [
+    "Xiaomi Camera",
+    "Xiaomi MediaEditor"
+   ],
+   "edits": [
+    "cropped"
+   ]
+  },
+  "hdr": true,
+  "live": {
+   "src": "live/MVIMG_20260404_155041_1775399712576edit.mp4",
+   "bytes": 4297290,
+   "secs": 3.0
   },
   "dhash": "0085000600058371499459ba49ba49ba266c664b27492573114a24c9247d007b",
-  "v": "995f5b842d",
-  "schema": 2
+  "v": "61e4e7ebaa",
+  "schema": 3
  },
  {
   "id": "IMG_20260405_085630_1775399894644edit",
@@ -409,7 +771,7 @@
   "h": 2400,
   "tw": 720,
   "th": 960,
-  "bytes": 478179,
+  "bytes": 663414,
   "color": "#424b4d",
   "taken": "2026-04-04T15:43:19",
   "exif": {
@@ -419,11 +781,26 @@
    "fnumber": 2.96,
    "exposure": 0.01,
    "iso": 50,
-   "bias": 0.17
+   "bias": 0.17,
+   "program": "program",
+   "metering": "center",
+   "flash": false,
+   "wb": "auto",
+   "style": "Standard",
+   "hdr": true
   },
+  "tz": "+08:00",
+  "profile": "Display P3",
+  "orig": {
+   "w": 5637,
+   "h": 7515,
+   "bytes": 41650671,
+   "format": "JPEG"
+  },
+  "hdr": true,
   "dhash": "882389218d219e681e4032d078a13c217a283a20b8dc39bc080c2c0c382c3824",
-  "v": "6b8b7a1311",
-  "schema": 2
+  "v": "270968c958",
+  "schema": 3
  },
  {
   "id": "IMG_20260406_113404",
@@ -447,38 +824,15 @@
    "gps": [
     39.871092,
     116.36826
-   ]
+   ],
+   "program": "program",
+   "metering": "center",
+   "flash": false,
+   "wb": "auto"
   },
   "dhash": "64042c042408501862b0c116f4477ccb5ce91cad1ead1eac16ae162e36ae962f",
   "v": "6ec4c98591",
-  "schema": 2
- },
- {
-  "id": "IMG_20260404_130241_1775297058129edit",
-  "src": "photos/IMG_20260404_130241_1775297058129edit.jpg",
-  "thumb": "thumbs/IMG_20260404_130241_1775297058129edit.webp",
-  "w": 1807,
-  "h": 2400,
-  "tw": 723,
-  "th": 960,
-  "bytes": 583983,
-  "color": "#1c1a1b",
-  "taken": "2026-04-04T13:02:41",
-  "exif": {
-   "camera": "Xiaomi 17 Ultra by Leica",
-   "focal": 26.5,
-   "focal35": 115,
-   "fnumber": 2.96,
-   "exposure": 0.000625,
-   "iso": 400,
-   "gps": [
-    39.869229,
-    116.371307
-   ]
-  },
-  "dhash": "47256fa4e7a44f84678267894f80bf807e889e808f01bcc501cc2fccbfc19ac5",
-  "v": "ecc665ebcd",
-  "schema": 2
+  "schema": 3
  },
  {
   "id": "IMG_20260404_134549_1775400287228edit",
@@ -488,7 +842,7 @@
   "h": 1800,
   "tw": 960,
   "th": 720,
-  "bytes": 676043,
+  "bytes": 861009,
   "color": "#584d3a",
   "taken": "2026-04-04T12:56:21",
   "exif": {
@@ -502,11 +856,26 @@
    "gps": [
     39.86971,
     116.370281
-   ]
+   ],
+   "program": "program",
+   "metering": "center",
+   "flash": false,
+   "wb": "auto",
+   "style": "Standard",
+   "hdr": true
   },
+  "tz": "+08:00",
+  "profile": "Display P3",
+  "orig": {
+   "w": 5298,
+   "h": 3974,
+   "bytes": 38812991,
+   "format": "JPEG"
+  },
+  "hdr": true,
   "dhash": "fd1cfd1eff0efa8efd8fed8cecc4e946c0d386b28c729c339c07dc43dce3cce2",
-  "v": "af48a5fd2c",
-  "schema": 2
+  "v": "8cf81b1e51",
+  "schema": 3
  },
  {
   "id": "IMG_20260404_124922_1775459243461edit",
@@ -516,7 +885,7 @@
   "h": 2400,
   "tw": 720,
   "th": 960,
-  "bytes": 963987,
+  "bytes": 1228647,
   "color": "#4d4722",
   "taken": "2026-04-04T12:48:45",
   "exif": {
@@ -529,11 +898,26 @@
    "gps": [
     39.869612,
     116.370428
-   ]
+   ],
+   "program": "program",
+   "metering": "center",
+   "flash": false,
+   "wb": "auto",
+   "style": "Standard",
+   "hdr": true
   },
+  "tz": "+08:00",
+  "profile": "Display P3",
+  "orig": {
+   "w": 5534,
+   "h": 7379,
+   "bytes": 62427340,
+   "format": "JPEG"
+  },
+  "hdr": true,
   "dhash": "6d48a5e447497734c45563356c276e85ee042e966ef4f0165781de71eff8de38",
-  "v": "5fe48dddb9",
-  "schema": 2
+  "v": "372f596b51",
+  "schema": 3
  },
  {
   "id": "MVIMG_20260330_210457",
@@ -543,7 +927,7 @@
   "h": 2400,
   "tw": 723,
   "th": 960,
-  "bytes": 326139,
+  "bytes": 398197,
   "color": "#705b41",
   "taken": "2026-03-30T21:04:57",
   "exif": {
@@ -552,38 +936,41 @@
    "focal35": 100,
    "fnumber": 2.96,
    "exposure": 0.04,
-   "iso": 125
+   "iso": 125,
+   "program": "program",
+   "metering": "center",
+   "flash": false,
+   "wb": "auto",
+   "zoom": 4.3,
+   "hdr": true,
+   "live": true,
+   "style": "Standard"
   },
-  "dhash": "49fc53f6d3a45b425be65cf43870088609d6a672b6c222e3cd83fe03fe40fc02",
-  "v": "737939a76f",
-  "schema": 2
- },
- {
-  "id": "MVIMG_20260325_131349_1774416419015edit",
-  "src": "photos/MVIMG_20260325_131349_1774416419015edit.jpg",
-  "thumb": "thumbs/MVIMG_20260325_131349_1774416419015edit.webp",
-  "w": 1799,
-  "h": 2400,
-  "tw": 720,
-  "th": 960,
-  "bytes": 444147,
-  "color": "#b8492c",
-  "taken": "2026-03-25T13:13:50",
-  "exif": {
-   "camera": "Xiaomi 17 Ultra by Leica",
-   "focal": 8.7,
-   "focal35": 35,
-   "fnumber": 1.67,
-   "exposure": 0.004173,
-   "iso": 50,
-   "gps": [
-    39.952862,
-    116.311328
+  "tz": "+08:00",
+  "profile": "Display P3",
+  "orig": {
+   "w": 3072,
+   "h": 4080,
+   "bytes": 11555894,
+   "format": "JPEG"
+  },
+  "made": {
+   "author": "Shichao Song",
+   "copyright": "ki-seki.github.io",
+   "signer": "Xiaomi Communications Co., Ltd",
+   "tools": [
+    "Xiaomi Camera"
    ]
   },
-  "dhash": "68620fe440f449883526249c249264b424cbee677a27c318899839586138c07e",
-  "v": "9f8da4df11",
-  "schema": 2
+  "hdr": true,
+  "live": {
+   "src": "live/MVIMG_20260330_210457.mp4",
+   "bytes": 4531509,
+   "secs": 2.5
+  },
+  "dhash": "49fc53f6d3a45b425be65cf43870088609d6a672b6c222e3cd83fe03fe40fc02",
+  "v": "1006055aa7",
+  "schema": 3
  },
  {
   "id": "MVIMG_20260322_140931_1774163482824edit",
@@ -593,7 +980,7 @@
   "h": 2400,
   "tw": 720,
   "th": 960,
-  "bytes": 478504,
+  "bytes": 600001,
   "color": "#545045",
   "taken": "2026-03-22T14:09:32",
   "exif": {
@@ -606,11 +993,42 @@
    "gps": [
     39.968281,
     116.302439
+   ],
+   "program": "program",
+   "metering": "center",
+   "flash": false,
+   "wb": "auto",
+   "live": true,
+   "style": "Standard",
+   "hdr": true
+  },
+  "tz": "+08:00",
+  "profile": "Display P3",
+  "orig": {
+   "w": 3072,
+   "h": 4080
+  },
+  "made": {
+   "author": "Shichao Song",
+   "copyright": "ki-seki.github.io",
+   "signer": "Xiaomi Communications Co., Ltd",
+   "tools": [
+    "Xiaomi Camera",
+    "Xiaomi MediaEditor"
+   ],
+   "edits": [
+    "cropped"
    ]
   },
+  "hdr": true,
+  "live": {
+   "src": "live/MVIMG_20260322_140931_1774163482824edit.mp4",
+   "bytes": 3385764,
+   "secs": 3.1
+  },
   "dhash": "004208250c45183142804831c131c221022102318031803118011ed084819d95",
-  "v": "e144c73c88",
-  "schema": 2
+  "v": "53a72f11f1",
+  "schema": 3
  },
  {
   "id": "MVIMG_20260322_140642_1774162651010edit",
@@ -620,7 +1038,7 @@
   "h": 1409,
   "tw": 720,
   "th": 960,
-  "bytes": 229170,
+  "bytes": 399759,
   "color": "#938031",
   "taken": "2026-03-22T14:06:43",
   "exif": {
@@ -633,11 +1051,44 @@
    "gps": [
     39.968272,
     116.302532
+   ],
+   "program": "program",
+   "metering": "center",
+   "flash": false,
+   "wb": "auto",
+   "live": true,
+   "style": "Standard",
+   "hdr": true
+  },
+  "tz": "+08:00",
+  "profile": "Display P3",
+  "orig": {
+   "w": 3072,
+   "h": 4080
+  },
+  "made": {
+   "author": "Shichao Song",
+   "copyright": "ki-seki.github.io",
+   "signer": "Xiaomi Communications Co., Ltd",
+   "tools": [
+    "Xiaomi Camera",
+    "Xiaomi MediaEditor"
+   ],
+   "edits": [
+    "cropped",
+    "enhanced",
+    "adjustedColor"
    ]
   },
+  "hdr": true,
+  "live": {
+   "src": "live/MVIMG_20260322_140642_1774162651010edit.mp4",
+   "bytes": 1223376,
+   "secs": 3.1
+  },
   "dhash": "2c162d8665160722c4c8dd44cb8becc34cc55cc78c731d2f25a730b7583e7317",
-  "v": "8d5791ce0d",
-  "schema": 2
+  "v": "428ed298fc",
+  "schema": 3
  },
  {
   "id": "MVIMG_20260319_174818_1773917225434edit",
@@ -647,7 +1098,7 @@
   "h": 1800,
   "tw": 960,
   "th": 720,
-  "bytes": 380740,
+  "bytes": 495307,
   "color": "#67564e",
   "taken": "2026-03-19T17:48:18",
   "exif": {
@@ -660,11 +1111,30 @@
    "gps": [
     39.965293,
     116.314868
-   ]
+   ],
+   "program": "program",
+   "metering": "center",
+   "flash": false,
+   "wb": "auto",
+   "hdr": true,
+   "live": true,
+   "style": "Standard"
+  },
+  "tz": "+08:00",
+  "profile": "Display P3",
+  "orig": {
+   "w": 4080,
+   "h": 3072
+  },
+  "hdr": true,
+  "live": {
+   "src": "live/MVIMG_20260319_174818_1773917225434edit.mp4",
+   "bytes": 3294086,
+   "secs": 2.3
   },
   "dhash": "0130403040d010e011315d925c916d93f6a1fdc3edc48b66dc603e743630364c",
-  "v": "f5183c7a1b",
-  "schema": 2
+  "v": "d98c01cf7c",
+  "schema": 3
  },
  {
   "id": "IMG_20260317_092734",
@@ -674,7 +1144,7 @@
   "h": 2400,
   "tw": 723,
   "th": 960,
-  "bytes": 562253,
+  "bytes": 805171,
   "color": "#7d7777",
   "taken": "2026-03-17T09:27:34",
   "exif": {
@@ -687,11 +1157,27 @@
    "gps": [
     39.968341,
     116.313839
-   ]
+   ],
+   "program": "program",
+   "metering": "center",
+   "flash": false,
+   "wb": "auto",
+   "zoom": 3.2,
+   "style": "Standard",
+   "hdr": true
   },
+  "tz": "+08:00",
+  "profile": "Display P3",
+  "orig": {
+   "w": 3072,
+   "h": 4080,
+   "bytes": 21994637,
+   "format": "JPEG"
+  },
+  "hdr": true,
   "dhash": "c640ab49e73049e0c1e2c36281a207e506d103d1061906184600840004000c04",
-  "v": "001a7292b1",
-  "schema": 2
+  "v": "f1a6c64a44",
+  "schema": 3
  },
  {
   "id": "MVIMG_20260312_095656",
@@ -701,7 +1187,7 @@
   "h": 2400,
   "tw": 723,
   "th": 960,
-  "bytes": 275637,
+  "bytes": 371382,
   "color": "#7f828b",
   "taken": "2026-03-12T09:56:57",
   "exif": {
@@ -714,11 +1200,33 @@
    "gps": [
     39.955071,
     116.314561
-   ]
+   ],
+   "program": "program",
+   "metering": "center",
+   "flash": false,
+   "wb": "auto",
+   "zoom": 17.2,
+   "live": true,
+   "style": "Standard",
+   "hdr": true
+  },
+  "tz": "+08:00",
+  "profile": "Display P3",
+  "orig": {
+   "w": 3072,
+   "h": 4080,
+   "bytes": 6512064,
+   "format": "JPEG"
+  },
+  "hdr": true,
+  "live": {
+   "src": "live/MVIMG_20260312_095656.mp4",
+   "bytes": 2175277,
+   "secs": 1.7
   },
   "dhash": "01030043004522132232703b5919e1fad30dc6aac6a206aa84aa672a2a3a1a3a",
-  "v": "b1846ebfb1",
-  "schema": 2
+  "v": "48255a0917",
+  "schema": 3
  },
  {
   "id": "IMG_20260308_220713",
@@ -728,7 +1236,7 @@
   "h": 2400,
   "tw": 720,
   "th": 960,
-  "bytes": 721449,
+  "bytes": 824478,
   "color": "#554f46",
   "taken": "2026-03-08T22:00:15",
   "exif": {
@@ -741,11 +1249,30 @@
    "gps": [
     39.968541,
     116.310016
-   ]
+   ],
+   "program": "program",
+   "metering": "center",
+   "flash": false,
+   "wb": "auto",
+   "hdr": true,
+   "live": true,
+   "style": "Standard"
+  },
+  "tz": "+08:00",
+  "profile": "Display P3",
+  "orig": {
+   "w": 3072,
+   "h": 4080
+  },
+  "hdr": true,
+  "live": {
+   "src": "live/IMG_20260308_220713.mp4",
+   "bytes": 1711024,
+   "secs": 3.1
   },
   "dhash": "4b80538353835391861de68387e333d132d132d576c7d7a34589315292409200",
-  "v": "d43354408e",
-  "schema": 2
+  "v": "9ad923d5d3",
+  "schema": 3
  },
  {
   "id": "MVIMG_20260302_184154",
@@ -755,7 +1282,7 @@
   "h": 2400,
   "tw": 723,
   "th": 960,
-  "bytes": 505801,
+  "bytes": 606512,
   "color": "#4f3338",
   "taken": "2026-03-02T18:41:54",
   "exif": {
@@ -768,11 +1295,34 @@
    "gps": [
     34.719399,
     113.73977
-   ]
+   ],
+   "alt": 47,
+   "program": "program",
+   "metering": "center",
+   "flash": false,
+   "wb": "auto",
+   "zoom": 3.2,
+   "live": true,
+   "style": "Standard",
+   "hdr": true
+  },
+  "tz": "+08:00",
+  "profile": "Display P3",
+  "orig": {
+   "w": 3072,
+   "h": 4080,
+   "bytes": 5886466,
+   "format": "JPEG"
+  },
+  "hdr": true,
+  "live": {
+   "src": "live/MVIMG_20260302_184154.mp4",
+   "bytes": 2509521,
+   "secs": 2.5
   },
   "dhash": "e000a0007e381e3956895f496d20a83d3d28270e1e4ec6fcf92cfd04fd24f024",
-  "v": "d3a2538b75",
-  "schema": 2
+  "v": "fe16f1ff6c",
+  "schema": 3
  },
  {
   "id": "MVIMG_20260302_163925",
@@ -782,7 +1332,7 @@
   "h": 2400,
   "tw": 723,
   "th": 960,
-  "bytes": 673367,
+  "bytes": 818316,
   "color": "#707160",
   "taken": "2026-03-02T16:39:26",
   "exif": {
@@ -795,11 +1345,33 @@
    "gps": [
     34.750435,
     113.740986
-   ]
+   ],
+   "program": "program",
+   "metering": "center",
+   "flash": false,
+   "wb": "auto",
+   "zoom": 3.2,
+   "hdr": true,
+   "live": true,
+   "style": "Eternal"
+  },
+  "tz": "+08:00",
+  "profile": "Display P3",
+  "orig": {
+   "w": 3072,
+   "h": 4080,
+   "bytes": 10646067,
+   "format": "JPEG"
+  },
+  "hdr": true,
+  "live": {
+   "src": "live/MVIMG_20260302_163925.mp4",
+   "bytes": 5426823,
+   "secs": 3.1
   },
   "dhash": "757b7be92d393f083c01585614b44c2c4c4468047806fc017e007f007f047f82",
-  "v": "9e1f54087a",
-  "schema": 2
+  "v": "84e266516e",
+  "schema": 3
  },
  {
   "id": "MVIMG_20260213_212527",
@@ -809,7 +1381,7 @@
   "h": 2400,
   "tw": 720,
   "th": 960,
-  "bytes": 228133,
+  "bytes": 290038,
   "color": "#83705d",
   "taken": "2026-02-13T21:25:27",
   "exif": {
@@ -822,11 +1394,32 @@
    "gps": [
     34.746844,
     113.667259
-   ]
+   ],
+   "program": "program",
+   "metering": "center",
+   "flash": false,
+   "wb": "auto",
+   "zoom": 2.0,
+   "live": true,
+   "hdr": true
+  },
+  "tz": "+08:00",
+  "profile": "Display P3",
+  "orig": {
+   "w": 3072,
+   "h": 4096,
+   "bytes": 5935170,
+   "format": "JPEG"
+  },
+  "hdr": true,
+  "live": {
+   "src": "live/MVIMG_20260213_212527.mp4",
+   "bytes": 3703920,
+   "secs": 2.0
   },
   "dhash": "ef8bf643a9cfb19d839ecb9bcd9dd9efebeeb1fdf3fbe7f86ffccff8ffbefb9f",
-  "v": "e5c8dc6107",
-  "schema": 2
+  "v": "d578c69593",
+  "schema": 3
  },
  {
   "id": "MVIMG_20260212_111539",
@@ -836,7 +1429,7 @@
   "h": 2400,
   "tw": 720,
   "th": 960,
-  "bytes": 409002,
+  "bytes": 536242,
   "color": "#7a7b7f",
   "taken": "2026-02-12T11:15:39",
   "exif": {
@@ -849,11 +1442,32 @@
    "gps": [
     39.969247,
     116.303224
-   ]
+   ],
+   "program": "program",
+   "metering": "center",
+   "flash": false,
+   "wb": "auto",
+   "zoom": 5.8,
+   "live": true,
+   "hdr": true
+  },
+  "tz": "+08:00",
+  "profile": "Display P3",
+  "orig": {
+   "w": 3072,
+   "h": 4096,
+   "bytes": 5818349,
+   "format": "JPEG"
+  },
+  "hdr": true,
+  "live": {
+   "src": "live/MVIMG_20260212_111539.mp4",
+   "bytes": 2409802,
+   "secs": 1.8
   },
   "dhash": "6cd92a4c66cd264c264c2648264c2448264c2448224c64482644644c2244644c",
-  "v": "146b98d7ce",
-  "schema": 2
+  "v": "f9821b323e",
+  "schema": 3
  },
  {
   "id": "MVIMG_20260117_192438",
@@ -863,7 +1477,7 @@
   "h": 2400,
   "tw": 720,
   "th": 960,
-  "bytes": 372400,
+  "bytes": 457378,
   "color": "#302a26",
   "taken": "2026-01-17T19:24:38",
   "exif": {
@@ -876,11 +1490,33 @@
    "gps": [
     39.966982,
     116.307454
-   ]
+   ],
+   "alt": 48,
+   "program": "program",
+   "metering": "center",
+   "flash": false,
+   "wb": "auto",
+   "zoom": 2.0,
+   "live": true,
+   "hdr": true
+  },
+  "tz": "+08:00",
+  "profile": "Display P3",
+  "orig": {
+   "w": 3072,
+   "h": 4096,
+   "bytes": 6807072,
+   "format": "JPEG"
+  },
+  "hdr": true,
+  "live": {
+   "src": "live/MVIMG_20260117_192438.mp4",
+   "bytes": 4257557,
+   "secs": 1.5
   },
   "dhash": "5c617e80f5407e10ff007f00ff00ff02bf00db01f600be90d912b88b3532e3a3",
-  "v": "8615c515f0",
-  "schema": 2
+  "v": "aadc2edcca",
+  "schema": 3
  },
  {
   "id": "MVIMG_20260116_170250",
@@ -890,7 +1526,7 @@
   "h": 2400,
   "tw": 720,
   "th": 960,
-  "bytes": 514410,
+  "bytes": 608935,
   "color": "#706454",
   "taken": "2026-01-16T17:02:50",
   "exif": {
@@ -903,11 +1539,32 @@
    "gps": [
     39.955178,
     116.314463
-   ]
+   ],
+   "program": "program",
+   "metering": "center",
+   "flash": false,
+   "wb": "auto",
+   "zoom": 2.0,
+   "live": true,
+   "hdr": true
+  },
+  "tz": "+08:00",
+  "profile": "Display P3",
+  "orig": {
+   "w": 3072,
+   "h": 4096,
+   "bytes": 7290196,
+   "format": "JPEG"
+  },
+  "hdr": true,
+  "live": {
+   "src": "live/MVIMG_20260116_170250.mp4",
+   "bytes": 3039807,
+   "secs": 2.9
   },
   "dhash": "800000000000400061925192a5f7b9368e0da68d81c186f10778cb968a4f1c63",
-  "v": "a1a6551e16",
-  "schema": 2
+  "v": "8278f9e39d",
+  "schema": 3
  },
  {
   "id": "MVIMG_20251224_160901",
@@ -917,7 +1574,7 @@
   "h": 2400,
   "tw": 720,
   "th": 960,
-  "bytes": 550724,
+  "bytes": 663766,
   "color": "#6f6d69",
   "taken": "2025-12-24T16:09:01",
   "exif": {
@@ -931,11 +1588,32 @@
    "gps": [
     39.955321,
     116.315097
-   ]
+   ],
+   "program": "program",
+   "metering": "center",
+   "flash": false,
+   "wb": "auto",
+   "zoom": 3.1,
+   "hdr": true,
+   "live": true
+  },
+  "tz": "+08:00",
+  "profile": "Display P3",
+  "orig": {
+   "w": 3072,
+   "h": 4096,
+   "bytes": 7133069,
+   "format": "JPEG"
+  },
+  "hdr": true,
+  "live": {
+   "src": "live/MVIMG_20251224_160901.mp4",
+   "bytes": 3606112,
+   "secs": 3.0
   },
   "dhash": "f5e4f4f1fff5feb6eeb7eabe32c9f34cd8c4a8d1bb89389b3784b1e0e8bacab3",
-  "v": "a05ec62eb6",
-  "schema": 2
+  "v": "9c2619be84",
+  "schema": 3
  },
  {
   "id": "IMG_20251214_125259",
@@ -945,7 +1623,7 @@
   "h": 2085,
   "tw": 715,
   "th": 960,
-  "bytes": 286932,
+  "bytes": 351707,
   "color": "#965b50",
   "taken": "2025-12-14T09:35:48",
   "exif": {
@@ -959,11 +1637,24 @@
    "gps": [
     39.919347,
     116.390169
-   ]
+   ],
+   "program": "program",
+   "metering": "center",
+   "flash": false,
+   "wb": "auto",
+   "hdr": true,
+   "live": true
   },
+  "tz": "+08:00",
+  "profile": "Display P3",
+  "orig": {
+   "w": 3072,
+   "h": 4096
+  },
+  "hdr": true,
   "dhash": "c540c004c504c184e184c1c0c070f038e11cc49ecb14d354d354c558ebec9483",
-  "v": "8ca5d3eb85",
-  "schema": 2
+  "v": "abb765d7af",
+  "schema": 3
  },
  {
   "id": "MVIMG_20251214_090907",
@@ -973,7 +1664,7 @@
   "h": 2400,
   "tw": 720,
   "th": 960,
-  "bytes": 366932,
+  "bytes": 451902,
   "color": "#66738b",
   "taken": "2025-12-14T09:09:07",
   "exif": {
@@ -987,11 +1678,32 @@
    "gps": [
     39.91752,
     116.390072
-   ]
+   ],
+   "program": "program",
+   "metering": "center",
+   "flash": false,
+   "wb": "auto",
+   "zoom": 2.9,
+   "hdr": true,
+   "live": true
+  },
+  "tz": "+08:00",
+  "profile": "Display P3",
+  "orig": {
+   "w": 3072,
+   "h": 4096,
+   "bytes": 5318967,
+   "format": "JPEG"
+  },
+  "hdr": true,
+  "live": {
+   "src": "live/MVIMG_20251214_090907.mp4",
+   "bytes": 2664803,
+   "secs": 3.1
   },
   "dhash": "000000000000000000000400074000e0113814eee1cf8e2fa7ee07d80687f243",
-  "v": "50f2d3b6cd",
-  "schema": 2
+  "v": "e9d7bf9a12",
+  "schema": 3
  },
  {
   "id": "MVIMG_20251120_125419",
@@ -1001,7 +1713,7 @@
   "h": 2400,
   "tw": 720,
   "th": 960,
-  "bytes": 412658,
+  "bytes": 504841,
   "color": "#917666",
   "taken": "2025-11-20T12:54:19",
   "exif": {
@@ -1015,11 +1727,32 @@
    "gps": [
     39.954729,
     116.313696
-   ]
+   ],
+   "program": "program",
+   "metering": "center",
+   "flash": false,
+   "wb": "auto",
+   "zoom": 3.0,
+   "hdr": true,
+   "live": true
+  },
+  "tz": "+08:00",
+  "profile": "Display P3",
+  "orig": {
+   "w": 3072,
+   "h": 4096,
+   "bytes": 7510565,
+   "format": "JPEG"
+  },
+  "hdr": true,
+  "live": {
+   "src": "live/MVIMG_20251120_125419.mp4",
+   "bytes": 4475903,
+   "secs": 3.0
   },
   "dhash": "0fc19bc5b1803819f938b89cf5fcc3b007c003f801f081e104e161c972b6f89a",
-  "v": "ea357d8324",
-  "schema": 2
+  "v": "f7b995945a",
+  "schema": 3
  },
  {
   "id": "IMG_20251115_161502",
@@ -1029,7 +1762,7 @@
   "h": 2400,
   "tw": 720,
   "th": 960,
-  "bytes": 740354,
+  "bytes": 920931,
   "color": "#7d613a",
   "taken": "2025-11-15T16:15:02",
   "exif": {
@@ -1043,11 +1776,26 @@
    "gps": [
     39.984523,
     116.293158
-   ]
+   ],
+   "program": "program",
+   "metering": "center",
+   "flash": false,
+   "wb": "auto",
+   "zoom": 3.8,
+   "hdr": true
   },
+  "tz": "+08:00",
+  "profile": "Display P3",
+  "orig": {
+   "w": 3072,
+   "h": 4096,
+   "bytes": 4972515,
+   "format": "JPEG"
+  },
+  "hdr": true,
   "dhash": "fc0cfe09fc09fec0ffc0fe00fc0078006014ad61fbc1ff00e3c00f009f001f00",
-  "v": "8b5193c543",
-  "schema": 2
+  "v": "d18cee2c16",
+  "schema": 3
  },
  {
   "id": "IMG_20251109_111515",
@@ -1057,7 +1805,7 @@
   "h": 2400,
   "tw": 720,
   "th": 960,
-  "bytes": 1011087,
+  "bytes": 1452507,
   "color": "#97782d",
   "taken": "2025-11-09T11:15:16",
   "exif": {
@@ -1071,11 +1819,26 @@
    "gps": [
     39.96961,
     116.304274
-   ]
+   ],
+   "program": "program",
+   "metering": "center",
+   "flash": false,
+   "wb": "auto",
+   "zoom": 4.9,
+   "hdr": true
   },
+  "tz": "+08:00",
+  "profile": "Display P3",
+  "orig": {
+   "w": 3072,
+   "h": 4096,
+   "bytes": 7283938,
+   "format": "JPEG"
+  },
+  "hdr": true,
   "dhash": "278b9663143e393a37a124c32647aee6a2e4b2c4b2e6b4e8146439cc3a0889c4",
-  "v": "2ac85158a4",
-  "schema": 2
+  "v": "71d7948c91",
+  "schema": 3
  },
  {
   "id": "20251105232827_IMG_4980",
@@ -1085,8 +1848,8 @@
   "h": 2400,
   "tw": 640,
   "th": 960,
-  "bytes": 629869,
-  "color": "#596736",
+  "bytes": 658013,
+  "color": "#5a6736",
   "taken": "2025-11-05T23:28:27",
   "exif": {
    "camera": "Canon EOS R50",
@@ -1094,11 +1857,24 @@
    "focal": 141.0,
    "fnumber": 6.3,
    "exposure": 0.00625,
-   "iso": 2500
+   "iso": 2500,
+   "program": "shutter",
+   "metering": "pattern",
+   "flash": false,
+   "wb": "manual",
+   "serial": "213030004998",
+   "lens_serial": "4032007637"
   },
-  "dhash": "7850e84cf149a0bb8431c4b64e296b30ebc1de437d933f1999dcd0b641b663bf",
-  "v": "0563de1f1a",
-  "schema": 2
+  "tz": "+09:00",
+  "orig": {
+   "w": 4000,
+   "h": 6000,
+   "bytes": 10971919,
+   "format": "JPEG"
+  },
+  "dhash": "7850e84cf149a0bba431c4b64e296b30ebc1de437db33f1999dcd0b641b663bf",
+  "v": "bb21633d8b",
+  "schema": 3
  },
  {
   "id": "IMG_20251102_075431",
@@ -1122,11 +1898,15 @@
    "gps": [
     39.969496,
     116.303252
-   ]
+   ],
+   "program": "program",
+   "metering": "center",
+   "flash": false,
+   "wb": "auto"
   },
   "dhash": "4733ab314b298b332b212a944b2875dbe7d818f2c3c06f377c3cc3c01c0fe154",
   "v": "2501f3e4ee",
-  "schema": 2
+  "schema": 3
  },
  {
   "id": "IMG_20251025_103149",
@@ -1136,7 +1916,7 @@
   "h": 2400,
   "tw": 960,
   "th": 960,
-  "bytes": 747657,
+  "bytes": 1034553,
   "color": "#92969b",
   "taken": "2025-10-25T10:31:49",
   "exif": {
@@ -1150,11 +1930,26 @@
    "gps": [
     39.937985,
     116.349007
-   ]
+   ],
+   "program": "program",
+   "metering": "center",
+   "flash": false,
+   "wb": "auto",
+   "zoom": 3.3,
+   "hdr": true
   },
+  "tz": "+08:00",
+  "profile": "Display P3",
+  "orig": {
+   "w": 3072,
+   "h": 3072,
+   "bytes": 3556099,
+   "format": "JPEG"
+  },
+  "hdr": true,
   "dhash": "401004012034102900680269a36487f68076c03685689309829178a0937c24fc",
-  "v": "a7471a02e2",
-  "schema": 2
+  "v": "cab60cc779",
+  "schema": 3
  },
  {
   "id": "IMG_20251021_103247_1772797619929edit",
@@ -1164,7 +1959,7 @@
   "h": 2400,
   "tw": 720,
   "th": 960,
-  "bytes": 1216049,
+  "bytes": 1583752,
   "color": "#635e48",
   "taken": "2025-10-21T10:32:47",
   "exif": {
@@ -1177,11 +1972,23 @@
    "gps": [
     39.969255,
     116.304518
-   ]
+   ],
+   "program": "program",
+   "metering": "center",
+   "flash": false,
+   "wb": "auto",
+   "hdr": true
   },
+  "tz": "+08:00",
+  "profile": "Display P3",
+  "orig": {
+   "w": 3072,
+   "h": 4096
+  },
+  "hdr": true,
   "dhash": "ad0adcb067a80a9c82482461033884ac0c6906710011c44534ca20cd229832f4",
-  "v": "0a75a69737",
-  "schema": 2
+  "v": "edbe38bcf7",
+  "schema": 3
  },
  {
   "id": "IMG_20250930_171706",
@@ -1191,7 +1998,7 @@
   "h": 2400,
   "tw": 960,
   "th": 960,
-  "bytes": 1007422,
+  "bytes": 1296359,
   "color": "#716d52",
   "taken": "2025-09-30T17:09:01",
   "exif": {
@@ -1204,11 +2011,23 @@
    "gps": [
     39.939364,
     116.31545
-   ]
+   ],
+   "program": "program",
+   "metering": "center",
+   "flash": false,
+   "wb": "auto",
+   "hdr": true
   },
+  "tz": "+08:00",
+  "profile": "Display P3",
+  "orig": {
+   "w": 3072,
+   "h": 4096
+  },
+  "hdr": true,
   "dhash": "fe9f7bbf7881fc813f0328813a803900b191b39073e610619e76c736964a9e06",
-  "v": "4ac653d75e",
-  "schema": 2
+  "v": "8c64fc100b",
+  "schema": 3
  },
  {
   "id": "IMG_20251026_132529",
@@ -1218,7 +2037,7 @@
   "h": 1800,
   "tw": 960,
   "th": 720,
-  "bytes": 402931,
+  "bytes": 522567,
   "color": "#977b57",
   "taken": "2025-08-31T18:24:17",
   "exif": {
@@ -1231,11 +2050,23 @@
    "gps": [
     39.510272,
     116.408855
-   ]
+   ],
+   "program": "program",
+   "metering": "center",
+   "flash": false,
+   "wb": "auto",
+   "hdr": true
   },
+  "tz": "+08:00",
+  "profile": "Display P3",
+  "orig": {
+   "w": 4096,
+   "h": 3072
+  },
+  "hdr": true,
   "dhash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaeb2a6aaa6aa2738755254725642567056701",
-  "v": "2753026fd7",
-  "schema": 2
+  "v": "1f7354ddc2",
+  "schema": 3
  },
  {
   "id": "IMG_20250628_192208",
@@ -1245,7 +2076,7 @@
   "h": 1800,
   "tw": 960,
   "th": 720,
-  "bytes": 563440,
+  "bytes": 676742,
   "color": "#837f6d",
   "taken": "2025-06-28T19:22:09",
   "exif": {
@@ -1254,11 +2085,26 @@
    "focal35": 43,
    "fnumber": 1.6,
    "exposure": 0.04,
-   "iso": 1250
+   "iso": 1250,
+   "program": "program",
+   "metering": "center",
+   "flash": false,
+   "wb": "auto",
+   "zoom": 1.9,
+   "hdr": true
   },
+  "tz": "+08:00",
+  "profile": "Display P3",
+  "orig": {
+   "w": 4096,
+   "h": 3072,
+   "bytes": 4263461,
+   "format": "JPEG"
+  },
+  "hdr": true,
   "dhash": "6d58655a338edbb8f1cdf2efceeeeaf489b013ae87981f3a7870c1e483f18691",
-  "v": "6ce8daa5e3",
-  "schema": 2
+  "v": "b592810d89",
+  "schema": 3
  },
  {
   "id": "IMG_20250312_214608",
@@ -1268,7 +2114,7 @@
   "h": 1800,
   "tw": 960,
   "th": 720,
-  "bytes": 780829,
+  "bytes": 893163,
   "color": "#49403b",
   "taken": "2025-03-12T21:46:09",
   "exif": {
@@ -1281,11 +2127,24 @@
    "gps": [
     31.197373,
     121.417122
-   ]
+   ],
+   "program": "program",
+   "metering": "center",
+   "flash": false,
+   "wb": "auto",
+   "hdr": true
   },
+  "tz": "+08:00",
+  "orig": {
+   "w": 4096,
+   "h": 3072,
+   "bytes": 4797209,
+   "format": "JPEG"
+  },
+  "hdr": true,
   "dhash": "603372337a33322b78ebb86e9c6dd84fe8fd707b70b7f2c9f6663233e318938e",
-  "v": "36c5f9ab14",
-  "schema": 2
+  "v": "f38df297bb",
+  "schema": 3
  },
  {
   "id": "IMG_20230602_212841",
@@ -1295,7 +2154,7 @@
   "h": 1801,
   "tw": 960,
   "th": 720,
-  "bytes": 494079,
+  "bytes": 494689,
   "color": "#6a6a67",
   "taken": "2023-06-02T19:14:26",
   "exif": {
@@ -1308,26 +2167,22 @@
    "gps": [
     34.78767,
     113.804398
-   ]
+   ],
+   "program": "program",
+   "metering": "pattern",
+   "flash": false,
+   "wb": "auto",
+   "software": "HLK-AL00 3.0.0.165(C00E160R6P3)"
+  },
+  "profile": "sRGB",
+  "orig": {
+   "w": 3848,
+   "h": 2887,
+   "bytes": 2464881,
+   "format": "JPEG"
   },
   "dhash": "fe20c7c83bd0edf0f7c0f6e5f6e5f085f4a7f6e5e6e1fcf49fd4afe92668a78c",
-  "v": "98ab3b49a5",
-  "schema": 2
- },
- {
-  "id": "photo",
-  "src": "photos/photo.jpg",
-  "thumb": "thumbs/photo.webp",
-  "w": 1536,
-  "h": 1024,
-  "tw": 960,
-  "th": 640,
-  "bytes": 452758,
-  "color": "#b05a31",
-  "taken": null,
-  "exif": {},
-  "dhash": "9e8cb4d53413760acf134a52739463436b1529984d94c9a4cda1d9c19ae23152",
-  "v": "5dee12d95a",
-  "schema": 2
+  "v": "22f1c332e1",
+  "schema": 3
  }
 ]
