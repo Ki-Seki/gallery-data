@@ -1,5 +1,57 @@
 [
  {
+  "id": "IMG_20261206_173506",
+  "src": "photos/IMG_20261206_173506.jpg",
+  "thumb": "thumbs/IMG_20261206_173506.webp",
+  "w": 1807,
+  "h": 2400,
+  "tw": 723,
+  "th": 960,
+  "bytes": 571799,
+  "color": "#79653b",
+  "taken": "2026-12-06T17:35:06",
+  "exif": {
+   "camera": "Xiaomi 17 Ultra by Leica",
+   "focal": 26.5,
+   "focal35": 100,
+   "fnumber": 2.96,
+   "exposure": 0.03,
+   "iso": 2500,
+   "bias": 0.17,
+   "gps": [
+    39.961591,
+    116.301023
+   ],
+   "program": "program",
+   "metering": "center",
+   "flash": false,
+   "wb": "auto",
+   "zoom": 4.3,
+   "style": "Standard",
+   "hdr": true
+  },
+  "tz": "+08:00",
+  "profile": "Display P3",
+  "orig": {
+   "w": 3072,
+   "h": 4080,
+   "bytes": 21053252,
+   "format": "JPEG"
+  },
+  "made": {
+   "author": "Shichao Song",
+   "copyright": "ki-seki.github.io",
+   "signer": "Xiaomi Communications Co., Ltd",
+   "tools": [
+    "Xiaomi Camera"
+   ]
+  },
+  "hdr": true,
+  "dhash": "e000d040c881c981b943fe47fe4ce21cf8307c6066609c857180e3a0c3800700",
+  "v": "41501e11cd",
+  "schema": 3
+ },
+ {
   "id": "IMG_20261205_120328_1796452175664edit",
   "src": "photos/IMG_20261205_120328_1796452175664edit.jpg",
   "thumb": "thumbs/IMG_20261205_120328_1796452175664edit.webp",
