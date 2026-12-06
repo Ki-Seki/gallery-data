@@ -2147,6 +2147,46 @@
   "schema": 3
  },
  {
+  "id": "IMG_20250301_194101_1796569602058edit",
+  "src": "photos/IMG_20250301_194101_1796569602058edit.jpg",
+  "thumb": "thumbs/IMG_20250301_194101_1796569602058edit.webp",
+  "w": 2400,
+  "h": 1799,
+  "tw": 960,
+  "th": 720,
+  "bytes": 725772,
+  "color": "#4b4240",
+  "taken": "2025-03-01T19:41:01",
+  "exif": {
+   "camera": "Xiaomi REDMI K80",
+   "focal": 5.8,
+   "focal35": 29,
+   "fnumber": 1.6,
+   "exposure": 0.03,
+   "iso": 1250,
+   "gps": [
+    31.240051,
+    121.486254
+   ],
+   "metering": "center",
+   "flash": false,
+   "wb": "auto",
+   "hdr": true
+  },
+  "tz": "+08:00",
+  "profile": "Display P3",
+  "orig": {
+   "w": 4096,
+   "h": 3072,
+   "bytes": 9652091,
+   "format": "JPEG"
+  },
+  "hdr": true,
+  "dhash": "1b41cbe1efe0eff0eff0eff0e7f0e7d0ed92599ad99ea5abcc2ac8aec8aad8aa",
+  "v": "8c4f3451a2",
+  "schema": 3
+ },
+ {
   "id": "IMG_20230602_212841",
   "src": "photos/IMG_20230602_212841.jpg",
   "thumb": "thumbs/IMG_20230602_212841.webp",
